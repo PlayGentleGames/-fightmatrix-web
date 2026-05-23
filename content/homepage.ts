@@ -1,8 +1,7 @@
 /**
- * Homepage Copy v1 — implementation source.
- * Hero strings are exact per docs/homepage-structure-v1.md.
- * Other sections follow Homepage Copy v1 themes (Notion); aligned with
- * docs/homepage-structure-v1.md §4 and P1 release positioning drafts where noted.
+ * Homepage copy — governed by P4P docs/homepage-structure-v1.md (commit 47858e4+).
+ * Canonical phrase: Source-backed UFC matchup context.
+ * Web v1: no site analytics scripts (iOS Firebase disclosure in Privacy section only).
  */
 
 export const site = {
@@ -14,24 +13,25 @@ export const site = {
 
 export const hero = {
   positioning:
-    "Evidence-backed MMA matchup intelligence built around context, transparency, and trust.",
+    "Source-backed UFC matchup context built around transparency, limits, and trust.",
   supporting:
-    "FightMatrix provides structured fighter context, matchup analysis, and event intelligence designed for fans who value clarity over hype and evidence over speculation.",
+    "FightMatrix helps fans explore UFC cards, fighters, and matchups using curated data on file—structured context, not picks, odds, or hype.",
   ctaLabel: "Download on the App Store",
 } as const;
 
 export const whatFightMatrixIs = {
   title: "What FightMatrix Is",
   paragraphs: [
-    "FightMatrix is a calm, structured UFC companion for understanding matchups—not for picks, odds, or hype.",
-    "Browse upcoming and recent events, open a card, and explore matchup context built from stored fight history and curated data. When information is limited, FightMatrix says so.",
-    "The app is built for readers who want credible context before and after fight night. Data is curated and verified for the app’s scope; completeness varies by fighter and event.",
+    "FightMatrix is source-backed UFC matchup context for cards, fighters, and scheduled or completed bouts—curated data in the app, with honest limits when coverage is partial.",
+    "Browse upcoming and recent events, open a card, and explore bout context built from fight history and data on file. When information is limited, FightMatrix says so.",
+    "The app is for readers who want credible context before and after fight night—not picks, odds, or outcome predictions.",
   ],
   notTitle: "What it is not",
   notItems: [
     "Not a sportsbook, betting, or fantasy product",
     "Not a social feed or hot-take generator",
     "Not an official UFC app or UFC-endorsed service",
+    "Not outcome predictions or betting guidance",
   ],
   disclaimer:
     "UFC-related content is informational context only. FightMatrix is not affiliated with or endorsed by UFC.",
@@ -40,27 +40,27 @@ export const whatFightMatrixIs = {
 export const philosophy = {
   title: "Philosophy",
   pullQuote:
-    "Context over hot takes. Evidence over speculation. Restraint over hype.",
+    "Context over hot takes. Limits over hype. Source-backed over speculation.",
   pillars: [
     {
       heading: "Trust",
-      body: "Matchup intelligence is framed honestly—sample depth, partial cards, and read-only posture where the record on file does not support more.",
+      body: "Matchup context is framed honestly—sample depth, partial cards, and read-only posture where the record on file does not support more.",
     },
     {
       heading: "Evidence",
-      body: "Breakdowns draw on stored fight history and curated data. The product does not claim outcomes, locks, or certainty it cannot support.",
+      body: "Breakdowns draw on stored fight history and curated data on file. The product does not claim locks, guarantees, or certainty it cannot support.",
     },
     {
       heading: "Transparency",
-      body: "Limits and gaps are visible in the product. Sparse or incomplete coverage reads as source-backed incompleteness, not a broken experience.",
+      body: "Gaps and incomplete coverage are visible by design. Sparse states read as source-backed limits—not a broken experience.",
     },
     {
       heading: "Context",
-      body: "Fighter profiles and event cards are structured for clarity—so you can understand a matchup without sports-media noise.",
+      body: "Fighter profiles and event cards are structured for clarity—understand a matchup without sports-media noise.",
     },
     {
       heading: "Restraint",
-      body: "No prediction marketing, no betting framing, and no growth theatrics—just structured MMA intelligence for serious fans.",
+      body: "No prediction marketing, no betting framing, and no growth theatrics—calm UFC context for serious fans.",
     },
   ],
 } as const;
@@ -93,12 +93,12 @@ export const availability = {
   platform: "iOS",
   status:
     "FightMatrix is available on the App Store for iPhone and iPad (universal).",
-  note: "Regional availability follows Apple’s App Store distribution for your account and device.",
+  note: "Regional availability follows Apple’s App Store distribution for your account and device. Android is not offered.",
 } as const;
 
 export const privacySection = {
   title: "Privacy",
-  body: "FightMatrix is designed without accounts or in-app tracking for v1. The app presents curated, bundled fight and fighter information on device. Apple may process platform-level data related to downloads and diagnostics under Apple’s own policies.",
+  body: "The FightMatrix app uses curated, bundled fight and fighter data on device (not live scores); coverage may be partial. The iOS app uses limited Firebase Analytics (allowlisted operational events) and Firebase Crashlytics (crash diagnostics)—not for ads or profiling. This website does not use analytics or tracking scripts.",
   linkLabel: "Privacy Policy",
 } as const;
 
@@ -108,6 +108,6 @@ export const footer = {
 } as const;
 
 export const metadataCopy = {
-  title: "FightMatrix",
+  title: "FightMatrix — Source-backed UFC matchup context",
   description: hero.positioning,
 } as const;

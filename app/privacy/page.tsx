@@ -4,7 +4,8 @@ import { site } from "@/content/homepage";
 
 export const metadata: Metadata = {
   title: "Privacy Policy — FightMatrix",
-  description: "FightMatrix privacy policy.",
+  description:
+    "FightMatrix privacy policy — source-backed UFC matchup context app.",
 };
 
 export default function PrivacyPage() {
@@ -22,8 +23,11 @@ export default function PrivacyPage() {
         </h1>
         <div className="space-y-6 text-[var(--color-muted)] leading-relaxed text-base">
           <p>
-            FightMatrix is an independent MMA fight intelligence companion. It
-            is not an official UFC product and is not affiliated with or
+            FightMatrix is an independent app for{" "}
+            <strong className="text-[var(--color-fg)] font-medium">
+              source-backed UFC matchup context
+            </strong>
+            . It is not an official UFC product and is not affiliated with or
             endorsed by UFC.
           </p>
           <section>
@@ -31,20 +35,25 @@ export default function PrivacyPage() {
               Information we collect
             </h2>
             <p>
-              Based on current app behavior, FightMatrix does not collect
-              personal information directly from users. The app does not include
-              accounts, logins, or user-submitted content.
+              FightMatrix does not collect personal information directly from
+              users. The app does not include accounts, logins, or
+              user-submitted content.
             </p>
           </section>
           <section>
             <h2 className="text-[var(--color-fg)] font-medium mb-2">
-              Analytics and tracking
+              Analytics, ads, and tracking (iOS app)
             </h2>
             <p>
-              FightMatrix is not designed to track users across apps or
-              websites. If analytics, ads, or tracking are added in the future,
-              this policy and App Store disclosures will be updated before
-              release.
+              The iOS app uses Google Firebase for limited operational and
+              diagnostic purposes: Firebase Analytics (a small allowlisted set of
+              app events such as launch and opening core surfaces) and Firebase
+              Crashlytics (crash diagnostics). Custom parameters do not include
+              your name, search text, or fight content. FightMatrix does not use
+              these services for advertising, profiling, or selling data.
+            </p>
+            <p className="mt-4">
+              This marketing website does not use analytics or tracking scripts.
             </p>
           </section>
           <section>
@@ -62,9 +71,9 @@ export default function PrivacyPage() {
               Betting disclaimer
             </h2>
             <p>
-              FightMatrix is informational only. It is not a sportsbook, does
-              not provide gambling services, and does not guarantee fight
-              outcomes.
+              FightMatrix is informational only—not predictions or betting
+              guidance. It is not a sportsbook, does not provide gambling
+              services, and does not guarantee fight outcomes.
             </p>
           </section>
           <section>
