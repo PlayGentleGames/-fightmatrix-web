@@ -9,12 +9,28 @@ const geist = Geist({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://fightmatrix.bigdogstudios.app"),
   title: metadataCopy.title,
   description: metadataCopy.description,
   openGraph: {
     title: metadataCopy.title,
     description: metadataCopy.description,
     type: "website",
+    url: "https://fightmatrix.bigdogstudios.app",
+    images: [
+      {
+        url: "/og-image.png",
+        width: 1200,
+        height: 630,
+        alt: "FightMatrix — Source-backed UFC matchup context",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: metadataCopy.title,
+    description: metadataCopy.description,
+    images: ["/og-image.png"],
   },
 };
 

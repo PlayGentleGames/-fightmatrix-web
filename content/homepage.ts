@@ -7,7 +7,7 @@
 export const site = {
   name: "FightMatrix",
   appStoreUrl: "https://apps.apple.com/us/app/fightmatrix/id6766829215",
-  supportEmail: "watson.joe2222@gmail.com",
+  supportEmail: "support@bigdogstudios.app",
   privacyPath: "/privacy",
 } as const;
 
@@ -93,7 +93,7 @@ export const availability = {
   platform: "iOS",
   status:
     "FightMatrix is available on the App Store for iPhone and iPad (universal).",
-  note: "Regional availability follows Apple’s App Store distribution for your account and device. Android is not offered.",
+  note: "Regional availability follows Apple's App Store distribution for your account and device. Android is not offered.",
 } as const;
 
 export const privacySection = {
